@@ -1,0 +1,158 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE Finetuning the BERT model for different purposes}
+\end{center}
+
+\vspace{1cm}
+
+\begin{center}
+    \includegraphics[width=0.65\textwidth]{tex-BERT-projects-final-1.jpeg}
+\end{center}
+
+\vspace{0.5cm}
+
+Finetuning the BERT (Bidirectional Encoder Representations from Transformers) architecture for specific tasks is a common approach in natural language processing (NLP). BERT, developed by Google, is pre-trained on a large corpus of text and can be finetuned with just one additional output layer for a wide range of tasks.
+
+\section*{Project Ideas}
+
+\begin{enumerate}
+    \item \textbf{Sentiment Analysis}    
+    
+    \textbf{Project Idea:} Finetune BERT on product reviews or social media data to classify sentiments as positive, negative, or neutral.
+
+    \textbf{Dataset:} Use datasets like IMDb reviews, Yelp reviews, or Twitter data.
+
+    \item \textbf{Named Entity Recognition (NER)}
+
+    \textbf{Project Idea:} Adapt BERT to identify and classify names, organizations, locations, and other entities in text.
+
+    \textbf{Dataset:} Use datasets like CoNLL-2003, OntoNotes, or a custom dataset relevant to specific domains such as medical or legal texts.
+
+    \item \textbf{Question Answering}
+
+    \textbf{Project Idea:} Create a system that can answer questions based on a given context paragraph.
+
+    \textbf{Dataset:} SQuAD (Stanford Question Answering Dataset), Natural Questions, or TriviaQA.
+
+    \item \textbf{Text Summarization}
+
+    \textbf{Project Idea:} Develop a model to summarize long documents or articles.
+
+    \textbf{Dataset:} CNN/Daily Mail dataset, New York Times Annotated Corpus, or arXiv scientific papers.
+
+    \item \textbf{Language Translation}
+
+    \textbf{Project Idea:} Although BERT is not inherently designed for translation, it can be finetuned for this purpose, often in combination with other architectures.
+
+    \textbf{Dataset:} WMT (World Machine Translation), IWSLT (International Workshop on Spoken Language Translation).
+
+    \item \textbf{Chatbot Development}
+
+    \textbf{Project Idea:} Utilize BERT for understanding and generating responses in a conversational context.
+
+    \textbf{Dataset:} Cornell Movie Dialogues, Reddit comment chains, or create a domain-specific dataset.
+
+    \item \textbf{Toxic Comment Classification}
+
+    \textbf{Project Idea:} Finetune BERT to identify hate speech, offensive language, or other forms of toxic online behavior.
+
+    \textbf{Dataset:} Jigsaw Toxic Comment Classification Challenge dataset, Twitter data, or online forums.
+
+    \item \textbf{Legal Document Analysis}
+
+    \textbf{Project Idea:} Use BERT to extract relevant information, identify key clauses, or predict document relevance in legal contexts.
+
+    \textbf{Dataset:} Public legal document repositories, contracts, or court case descriptions.
+
+    \item \textbf{Medical Text Analysis}
+
+    \textbf{Project Idea:} Apply BERT to analyze clinical notes, medical research papers, or patient records for information extraction or decision support.
+
+    \textbf{Dataset:} MIMIC-III, PubMed, or other medical text corpora.
+
+    \item \textbf{Fake News Detection}
+
+    \textbf{Project Idea:} Detect and classify news articles as fake or real.
+
+    \textbf{Dataset:} FakeNewsNet, LIAR dataset, or a custom dataset compiled from fact-checking websites.
+\end{enumerate}
+
+\section*{Implementation Tips}
+
+\begin{itemize}
+    \item Utilize libraries like Hugging Face's Transformers for easy access to pre-trained BERT models.
+    \item Pay attention to data preprocessing (tokenization, handling of special tokens).
+    \item Be mindful of computational resources; BERT is resource-intensive.
+    \item Experiment with different BERT variants (such as BERT-base, BERT-large) and recent advancements (such as RoBERTa and DistilBERT) based on project requirements and resource availability.
+\end{itemize}
+
+\section*{Deliverables and Submission}
+
+Each student must submit the following three separate files. Do not compress or bundle files into a ZIP archive. All files must be submitted individually through the course LMS.
+
+\subsection*{1. Jupyter Notebook (.ipynb)}
+
+Submit your complete, runnable Jupyter Notebook file with all cells executed and outputs visible.
+
+The notebook must include:
+
+\begin{itemize}
+    \item A clear title cell identifying your name, project topic, and date.
+    \item Markdown cells explaining each major step (data loading, preprocessing, model setup, training, evaluation).
+    \item All training and evaluation outputs (loss curves, metrics, sample predictions).
+    \item Well-commented code throughout.
+\end{itemize}
+
+\textbf{File format:} \texttt{lastname\_firstname\_bert\_project.ipynb}
+
+\subsection*{2. PDF Export of the Notebook (.pdf)}
+
+Export your executed Jupyter Notebook as a PDF. This serves as a static, readable record of your work.
+
+To export, use \texttt{File $\rightarrow$ Download as $\rightarrow$ PDF via LaTeX} in Jupyter, or print to PDF from your browser.
+
+Ensure all outputs, plots, and results are visible in the exported file.
+
+\textbf{File format:} \texttt{lastname\_firstname\_bert\_project.pdf}
+
+\subsection*{3. Project Report (.pdf or .docx)}
+
+Submit a written project report (minimum 2 pages, excluding references) that covers the following sections:
+
+\begin{enumerate}
+    \item \textbf{Introduction:} Describe the problem, motivation, and the NLP task you selected.
+    \item \textbf{Dataset:} Describe the dataset used, its source, size, and any preprocessing steps applied.
+    \item \textbf{Methodology:} Explain the BERT variant used, the fine-tuning strategy, hyperparameter choices, and training setup.
+    \item \textbf{Results and Discussion:} Report evaluation metrics (accuracy, F1-score, etc.), include figures or tables, and discuss findings and limitations.
+    \item \textbf{Conclusion:} Summarize your work, key takeaways, and potential future directions.
+    \item \textbf{References:} List all sources cited in the report using a consistent citation style (APA or IEEE).
+\end{enumerate}
+
+\textbf{File format:}
+\begin{itemize}
+    \item \texttt{lastname\_firstname\_bert\_report.pdf}
+    \item or \texttt{lastname\_firstname\_bert\_report.docx}
+\end{itemize}
+
+\section*{Submission Checklist}
+
+Before submitting, confirm that you have uploaded all three files separately to the course LMS:
+
+\begin{itemize}
+    \item Jupyter Notebook file (.ipynb) --- all cells executed with visible outputs.
+    \item PDF export of the notebook (.pdf) --- all outputs and plots included.
+    \item Written project report (.pdf or .docx) --- minimum 2 pages, all required sections present.
+\end{itemize}
+
+\textbf{\textcolor{red}{
+    Do not submit a ZIP or compressed archive. Each file must be uploaded separately.}}
+
+\end{document}
